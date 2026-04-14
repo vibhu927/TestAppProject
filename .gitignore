@@ -1,0 +1,33 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+TestAppSolution.sln.ide
+
+# Rider
+.idea/
+
+# Build outputs
+/dist
+/build
+
+# Node
+node_modules/
+frontend/build/
+frontend/node_modules/
+
+# npm
+package-lock.json
+
+# VS Code
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+config.bat
